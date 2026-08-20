@@ -42,6 +42,7 @@
   <catalogs>Catalog.Контрагенты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
   <documents>Document.ПоступлениеТовара</documents>
   <accumulationRegisters>AccumulationRegister.Запасы</accumulationRegisters>
 </mdclass:Configuration>
