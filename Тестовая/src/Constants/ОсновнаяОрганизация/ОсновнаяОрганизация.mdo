@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5308d636-3bee-4448-b0e5-c56b254318a5">
+  <producedTypes>
+    <managerType typeId="b394b421-2417-478e-8e35-f3c806ce358b" valueTypeId="00f941ad-7e63-43d7-bd6f-0921917d0709"/>
+    <valueManagerType typeId="b6d3977c-3d8e-45e7-8a21-21b432118980" valueTypeId="af530076-84dd-4b69-951d-7ba3d7e401ff"/>
+    <valueKeyType typeId="93f92096-37bd-4176-8ed7-3bf2ca1c9c27" valueTypeId="d6c89d01-1e83-497a-9aab-17d67645f455"/>
+  </producedTypes>
+  <name>ОсновнаяОрганизация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основная организация</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Организации</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
