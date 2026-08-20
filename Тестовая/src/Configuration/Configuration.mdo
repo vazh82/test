@@ -45,5 +45,6 @@
   <catalogs>Catalog.Склады</catalogs>
   <catalogs>Catalog.Организации</catalogs>
   <documents>Document.ПоступлениеТовара</documents>
+  <documents>Document.РеализацияТовара</documents>
   <accumulationRegisters>AccumulationRegister.Запасы</accumulationRegisters>
 </mdclass:Configuration>

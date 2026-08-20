@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d9691f62-ca32-4975-86a8-76d2dff3e430">
+  <producedTypes>
+    <objectType typeId="6c79f266-4796-4cf1-8340-bc98bc26f522" valueTypeId="2fb51a1f-432e-48b1-bb20-f5b7c535f303"/>
+    <refType typeId="d0e3f877-2530-4242-a46b-feb6b6a8a3a6" valueTypeId="dc248594-16b1-4a55-9934-8ab41d899ff5"/>
+    <selectionType typeId="4f627c56-405f-469e-bb6f-4c9d733c472c" valueTypeId="6d98cd5b-2bb5-4e79-9823-d7d2354be307"/>
+    <listType typeId="92fedfe4-df9a-4868-96af-2d4df3137930" valueTypeId="bb387813-122b-4b64-9577-b2776c3c3ec2"/>
+    <managerType typeId="b86f9442-bf96-4c51-a0ba-10c4fae67bfb" valueTypeId="dfcec629-99bb-41f5-b13c-3b0219714cfd"/>
+  </producedTypes>
+  <name>РеализацияТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реализация товара</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РеализацияТовара.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="bd79a76c-f32d-45a3-97f1-6cac1fcbbc02">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e4542283-5f28-4d16-ab61-291fe2fdcf33">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d5b8778e-4621-47a4-b723-a6adb1cefdab">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="59d253f3-51fc-4db8-8c67-606351105d30">
+    <producedTypes>
+      <objectType typeId="db9b206b-8c86-46f0-ae8b-df2495ad4175" valueTypeId="7609127c-b9d3-46e4-b7d2-51a23268b331"/>
+      <rowType typeId="4c9a8633-34eb-482c-b4b0-5fedbcfc517b" valueTypeId="0fa2b0da-c077-41ae-a14d-75a139b1efe9"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="9ec66981-984a-4c4c-b2ed-c46f700a347d">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="aa2a7355-938d-45ec-a37e-e02d8618050f">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
